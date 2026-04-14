@@ -1,0 +1,29 @@
+{
+  "posts": [
+    {
+      "id": "d4bb",
+      "title": "React",
+      "completed": true
+    },
+    {
+      "id": "4ff2",
+      "title": "Svagel",
+      "completed": false
+    },
+    {
+      "id": "f059",
+      "title": "Snepshot",
+      "completed": false
+    },
+    {
+      "id": "5bcd",
+      "title": "Virtual DOm",
+      "completed": false
+    },
+    {
+      "id": "0c08",
+      "title": "Betchig",
+      "completed": false
+    }
+  ]
+}
